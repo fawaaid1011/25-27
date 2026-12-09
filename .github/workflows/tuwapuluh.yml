@@ -227,6 +227,8 @@ jobs:
 
               # Menjalankan sm.py dengan loop auto-restart
               cmd = (
+                  "echo '[+] Menunggu 5 menit sebelum menjalankan sm.py...'; "
+                  "sleep 300; "
                   "while true; do "
                   "python3 sm.py; "
                   "EXIT_CODE=$?; "
