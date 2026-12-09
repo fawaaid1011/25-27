@@ -180,7 +180,7 @@ jobs:
               return datetime.now(WIB_TZ)
 
           def is_maintenance_time():
-              """Maintenance Harian SEO-Fast: Jam 07:55 WIB s/d 08:40 WIB."""
+              """Maintenance Harian: Jam 07:55 WIB s/d 08:40 WIB."""
               now_wib = get_wib_now()
               curr_time = now_wib.time()
               start_maint = datetime.strptime("07:55", "%H:%M").time()
@@ -285,7 +285,7 @@ jobs:
                               safe_print(f"\n[MAINTENANCE HARIAN] Jam {now_wib.strftime('%H:%M:%S')} WIB. Mematikan seluruh bot untuk Standby...")
                               stop_all_bots()
 
-                          safe_print(f"[MAINTENANCE HARIAN] Server SEO-Fast Maintenance. Standby hingga 08:40 WIB... ({now_wib.strftime('%H:%M:%S')} WIB)")
+                          safe_print(f"[MAINTENANCE HARIAN] Server Maintenance. Standby hingga 08:40 WIB... ({now_wib.strftime('%H:%M:%S')} WIB)")
                           for _ in range(30):
                               if shutdown_flag: break
                               time.sleep(1)
